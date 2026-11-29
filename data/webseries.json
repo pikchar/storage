@@ -174122,6 +174122,29 @@
       }
     }
   },
+  "5136": {
+    "lang": "hetulk",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BOGQ0NWU2OTUtODcyZS00ZGIwLWJkMzAtODFjY2JmYjMyOGQwXkEyXkFqcGc@._V1_QL75_UX800_.jpg",
+    "name": "Blade Runner 2099 (TV Mini Series 2026)",
+    "seasons": {
+      "Blade Runner 2099 (TV Mini Series 2026) Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQC2ith2rGroRa1q_Y9VnEayATn9Lu5Thmh0H19TN_xRBdg?e=qdlPoB",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCeBH42on8gQL-8tvgkSvpbAS8SQJLy-4Av7Helm71yfQI?e=9djcDP",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQA315lr4rzTRqA1AkdzlUccAb7vpmT0nc5bjN5TvBECtN0?e=PqzwAq",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQDJenyf6DflQIe6vtDmhFGpAbPl5443hKkzn4KGlpX_sr8?e=leMJ6h",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQAKThvyGTHqSqCHi2DBUGdNAQGhc1_1dvWxpy87NWmEtUU?e=4FEr8R",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQA-54-PvAakRaTex7EoW3NfARWDc32y8egVastmOOcfk3I?e=Xiz5XL",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCGJ5bW9vDMS4cvNR5HKUOPAWvTp3uhaacLXD_gQGTopNA?e=h6ICv4",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCcCMnZqM58Spah3Lpabkf3AWb3JbhrgWlotZdsBwpyO-E?e=BUZ2CH"
+        ]
+      },
+      "seasons_names": {
+        "season1": "Blade Runner 2099 (TV Mini Series 2026) Season 1"
+      }
+    }
+  },
   "12122": {
     "lang": "e",
     "mainPoster": "https://m.media-amazon.com/images/M/MV5BZTdkMGNhZmYtNzAxMy00NWJkLThkN2MtNjVkNzY0NzVlMWQ4XkEyXkFqcGdeQXVyMTA0MDgzNTE1._V1_.jpg",
@@ -174429,5 +174452,5 @@
       }
     }
   },
-  "header": 5135
+  "header": 5136
 }
