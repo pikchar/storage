@@ -174813,6 +174813,25 @@
       }
     }
   },
+  "5154": {
+    "lang": "a",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BZGYwZjNhZWMtYjg5Yi00OGUyLWJhNGUtZTk2YjRjYmY3NzJiXkEyXkFqcGc@._V1_.jpg",
+    "name": "The Rules (TV Series 2026)",
+    "seasons": {
+      "The Rules (TV Series 2026) Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/432f0b3a1fcdfed7/IQDc-Cc5zISASbFIEN7bd6hHAR1dqoGDcaUXv51_wXOEp8c?e=ZMves1",
+          "https://1drv.ms/v/c/432f0b3a1fcdfed7/IQD2VllLlgNJSY_YtkPZtix4AdVSTDBVKNx4NBwW9iVZLgk?e=ms9dTj",
+          "https://1drv.ms/v/c/432f0b3a1fcdfed7/IQA8eWVaCYYAR59RmLcVhySvAcdp3V715hn3ACAMeJ4bFbE?e=nI7eda",
+          "https://1drv.ms/v/c/432f0b3a1fcdfed7/IQD1FbF-91CWSYDUYcA_lSdoAev3tk-K4l6COLHE3eqG1Jo?e=EZtibx"
+        ]
+      },
+      "seasons_names": {
+        "season1": "The Rules (TV Series 2026) Season 1"
+      }
+    }
+  },
   "12122": {
     "lang": "e",
     "mainPoster": "https://m.media-amazon.com/images/M/MV5BZTdkMGNhZmYtNzAxMy00NWJkLThkN2MtNjVkNzY0NzVlMWQ4XkEyXkFqcGdeQXVyMTA0MDgzNTE1._V1_.jpg",
@@ -175120,5 +175139,5 @@
       }
     }
   },
-  "header": 5153
+  "header": 5154
 }
