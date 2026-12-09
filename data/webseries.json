@@ -69871,8 +69871,15 @@
           "https://1drv.ms/v/c/3c268fa0d7305d02/EcLQkI11aXVBs0Mbs6nfBYkB3ZISJEQtu_cz3lUVdyT9Zw?e=dvgZCd"
         ]
       },
+      "Bad Monkey Season 2": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAI-FhcJy4PRLFfW9B-b-qDAZs_rH1_436g-Dos7hOz7VM?e=uC7Yf7"
+        ]
+      },
       "seasons_names": {
-        "season1": "Bad Monkey Season 1"
+        "season1": "Bad Monkey Season 1",
+        "season2": "Bad Monkey Season 2"
       }
     }
   },
@@ -93609,10 +93616,21 @@
           "https://1drv.ms/v/c/c0d06e510338ace0/EfYJXTQJLjFKreID9HBs9qQB_YP8i_se0HQzX3nRUdCxvQ?e=ZovQSd"
         ]
       },
+      "The Gilded Age Season 4": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAV9_iTGfxzQaXM1bGLv7kYAa784VN69VGaMOv06eNbmGc?e=My8x6k",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQC_O67GGnLNT6cNqfsADrxfARqRKLu340alGU-sagB2WqM?e=eP1PdR",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDZi-537KEBR7YyU6tXCbprAX63_JUAGkEU6fhCumINV84?e=aa1tTk",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQALhrl76UTbQ5ZGSu26nqwXAf4zjCto3yO94XHU4-kAmS4?e=LT7kES",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQBOWDFAUfe2QaYp5hChp0J1AaJiR2abAYfNswCERSXplLU?e=AVrLFI"
+        ]
+      },
       "seasons_names": {
         "season1": "The Gilded Age Season 1",
         "season2": "The Gilded Age Season 2",
-        "season3": "The Gilded Age Season 3"
+        "season3": "The Gilded Age Season 3",
+        "season4": "The Gilded Age Season 4"
       }
     }
   },
@@ -174981,8 +174999,21 @@
           "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCTI-U4-_LqTo3XMF025L5uAQbV6wu2ebCQbNn6Lmk8SMM?e=eBo4We"
         ]
       },
+      "RJ Decker Season 2": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAmpLWGROzCRqQJHNx6f2JOAYNw_obi5OtpHA-QHj8Ki4A?e=c54sQR",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAtY180VSyMSZQtSJxxo5UNAaz7tMcEepPb8RXEDP7yCSo?e=ZzWdkl",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDqiwMGBeRTSLFTCpXII-_-ARy7eDHsaimzsTQ_p-ww3P4?e=n7BQXy",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQCi-dJpUO9CQ46QjqulAY-8AWjzJ6bBVWmVyNHF-izRXT4?e=AsMsg4",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQBWfD05b2Y4R5fUytjEm2NKAacMUOngYDa7Njijcgyd1dM?e=fsE2Fp",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQCEPRxvf5YSQK74E-iytElHAX6jNBullIUzIEuqy11Jqa8?e=PucufC",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDF0tyfO6VTS5luKRu2ytLyAehwwIzcITjf8ZOWtWxQM6Y?e=xzX6cA"
+        ]
+      },
       "seasons_names": {
-        "season1": "RJ Decker Season 1"
+        "season1": "RJ Decker Season 1",
+        "season2": "RJ Decker Season 2"
       }
     }
   },
@@ -175269,6 +175300,62 @@
       },
       "seasons_names": {
         "season1": "Vivant Season 1"
+      }
+    }
+  },
+  "5170": {
+    "lang": "r",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BZjcyZWNjYzgtMmUyNC00ZTBkLTg4NzYtODg1NmFiZTg3M2ZhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "name": "What a Boss Wants",
+    "seasons": {
+      "What a Boss Wants Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQBF7pDpOigbQYKVtdjB5bmAAR6e7xaNAjOFOyrjFDk9OHk?e=pKglXL",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQCSuD8L6gseTrbGYuZw4cRGAcJuTsGAHV4I9t3e4RugR54?e=dgivHB",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAYrPy2AgqISIMos_vFXcXgAdP1PwSfya5UZ_0GmZWK8QY?e=LGZqBH",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQCYLdfwdgJwSLe1tSQuzNa8Ab2d0Iz8CNPsBoPeer3134s?e=ifAfR0",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDBYxFzhKuUTagi47PtqmtjAX6W7I6amTOiWqSSNFk9UGU?e=JBEcGZ",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQBYgJOYnz-pSaDFP17hMN-rAfaICj2v1ftqQJnyE0pAyI0?e=8MKhCw"
+        ]
+      },
+      "seasons_names": {
+        "season1": "What a Boss Wants Season 1"
+      }
+    }
+  },
+  "5171": {
+    "lang": "htur",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BNmE1ZjRiOWUtNzg2Zi00YWM2LWFiMDItOTVjZmRkNGNkMTAzXkEyXkFqcGc@._V1_.jpg",
+    "name": "The Substitute",
+    "seasons": {
+      "The Substitute Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDknY5JS4-3Q7X5E7AYQ-baAXoZFEKf2XvCIdaGYUWnOgw?e=eIWLIe",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDmgDghh1s8SYB9xT6JZ8zpAc4DoNp1RxCL40pR4cc99aI?e=EkShV2",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAsMEaivh2MRrxGU0nv0817AYRtxr2_Ofi_CKOG9mdWVo8?e=XHcrB3",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQBmDQXkgge3Rr9inMFZji_LATHEDeuMHiH0ZClqvWWMH60?e=x5tqfs"
+        ]
+      },
+      "seasons_names": {
+        "season1": "The Substitute Season 1"
+      }
+    }
+  },
+  "5172": {
+    "lang": "hetul",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BNTE3OWI1M2QtYzM1Yy00NDY2LTkxZjAtZjUwNDVkMGY4NzBhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "name": "Sacred Jewel Sinui Guseul",
+    "seasons": {
+      "Sacred Jewel Sinui Guseul Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQD0IPD2SVNvT4q8Xo4ef6-IAX1crDqCCtm3gvm_PRxxEvA?e=hHQAVh"
+        ]
+      },
+      "seasons_names": {
+        "season1": "Sacred Jewel Sinui Guseul Season 1"
       }
     }
   },
@@ -175579,5 +175666,5 @@
       }
     }
   },
-  "header": 5169
+  "header": 5172
 }
