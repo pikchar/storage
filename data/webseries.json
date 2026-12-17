@@ -70729,8 +70729,22 @@
           "https://1drv.ms/v/c/7a369da75b583d9b/Ef38xTRxDLNJu8eOxsJTvzcBtyuro5-VVgIPA4myaZxRIw?e=guGS3w"
         ]
       },
+      "Call Me Bae Season 2": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQDoK2n_sk-CT6Y6CeLuqsB8AeWLzCT9UaexfUzV1QVak3A?e=5JXmmd",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQDWmfQKe1PwSJki_v6OzJJhAYwmocIt3YYS-v5FsUZB4MA?e=T5PNe9",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQCcQHKQtpd-RJjr6mSb3xZ0ASWRUlUtZwKtkBW5SWr1Id0?e=V2LCqC",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQDIvetQBlGkQYUJCvNJSO3TAW4qwZFEXePNLgRaRHCoITs?e=h4x0lX",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQAxy4YbmNEbRq1r1VIbOzSBASFTHaeWAz8Dhqn2cyjt9YE?e=MNpf7U",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQBnfarzJq0OQ5-Sr-8XHmpAAUN77FMipIZF2ju8uLHCEPQ?e=jkBaRj",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQAm_ZZ1rwOmR7O8qiduQXPyAR1HOkYxHYymq1eWAeR3zdE?e=FhBZ5P",
+          "https://1drv.ms/v/c/360b2a2bce53e2af/IQAvcc2IlX6qTb4fJq1hjXg3AWUmit2GaCjNcqIabNoWU8w?e=Ab5Mes"
+        ]
+      },
       "seasons_names": {
-        "season1": "Call Me Bae Season 1"
+        "season1": "Call Me Bae Season 1",
+        "season2": "Call Me Bae Season 2"
       }
     }
   },
@@ -176043,7 +176057,7 @@
   "5189": {
     "lang": "hetulb",
     "mainPoster": "https://m.media-amazon.com/images/M/MV5BNmRlMTY1YmQtYjU0MC00M2ZlLWI5MTEtMDlmNDQ2YmFhZmU4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "name": "Beast Games",
+    "name": "Beast Games season 3",
     "seasons": {
       "Beast Games Season 1": {
         "episodes_url": [
@@ -176054,7 +176068,7 @@
         ]
       },
       "seasons_names": {
-        "season1": "Beast Games Season 1"
+        "season1": "Beast Games season 3 Season 1"
       }
     }
   },
