@@ -18208,6 +18208,9 @@
   "z2000": "A",
   "z20000": "John Doe (2026)",
   "z20001": "Ramayana (2026)",
+  "z20002": "Avengers Doomsday (2026) (Pre-DVD)",
+  "z20003": "Chor Nikal Ke Bhaga 2 (2026)",
+  "z20004": "Dune Part Three (2026) (Pre-DVD)",
   "z2001": "The Swan Princess A Fairytale Is Born (2023)",
   "z2002": "A",
   "z2003": "The Covenant (2023)",
@@ -26204,5 +26207,5 @@
   "z9997": "Meet the Fockers (2004) ",
   "z9998": "Mirrors (2008) ",
   "z9999": "Mojin The Lost Legend (2015) ",
-  "zlast": "20001"
+  "zlast": "20004"
 }
