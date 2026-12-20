@@ -176151,6 +176151,93 @@
       }
     }
   },
+  "5190": {
+    "lang": "ez",
+    "mainPoster": "https://image.tmdb.org/t/p/original/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+    "name": "Hide and See (TV Series 2026) ",
+    "seasons": {
+      "Hide and See (TV Series 2026)  Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQBz63pjSFrPT5sLWyR1RMDKAfLB69NcP6v3gwleTy8-kPc?e=AALx6G",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQDyYveh1NgAQLnA-_Aato-_AX5KpTxF3FBSZbaZUJvwxVo?e=hNvtqM",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQBZ00Z6AsL4TqL0e2dFN7rdAU1vmkGPqD375V_7R_96VMk?e=MfxVnK",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQALavbyT5niR4-1CqVY1LtSASabW5RUZQ1hGe4GaJ1Yj2s?e=ICVivG",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQD5KCu08dunSov9QW3ud6lMAefVumRgMwL5D6qjt0aYKuo?e=Mz5Kag",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQADmglYiG6TSr8S__aU8dCMAfQbUK_VUub-5-PPBEYc9vA?e=cLeoQG",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQATrSMRb6oWQqv8yVrWMin3AcCMslkKE8w-CIVDv3erEjs?e=dRTkaG",
+          "https://1drv.ms/v/c/46b025d437c34cbc/IQD8HzSwE_iLQpdEOdQdFvvxAVraR_Pl_znNb3k73UGSih4?e=7uXKj9"
+        ]
+      },
+      "seasons_names": {
+        "season1": "Hide and See (TV Series 2026)  Season 1"
+      }
+    }
+  },
+  "5191": {
+    "lang": "e",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BNzkyM2Q3ZGEtMzE2YS00ZDJiLWFiMjgtN2QzMzEzZmRkOGRmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "name": "Sunshine Girls",
+    "seasons": {
+      "Sunshine Girls Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQBPLVdEN8rbRK294gv-u8RhARPA1oejDaaFRkPh4gxKPJs?e=uMHzCO",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQC0-GmH5koISJJsuBXIAkxTATv7Ra2a5kmDcAy8hcKMQGA?e=pbanWI",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQBHs8m2W_dCT4OFuc6n6fXAASY2vReRxTD5rydlX3VkRH8?e=VVGYNl",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQA6fvz5TxzeQ5L_yX-VQ9qjAUARpM1gtXvYYtJRYUGzV-8?e=GbfQ54",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQC_WXWY58fpQ5O1WzQwEduCATSB8EEPrka7XWujW_0S4Hw?e=PJ8Gdn",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQBL5MqKyCobTYKGsp4hp63PAVNc1rXF94kR1JBpJTT1-J0?e=czNRIb",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCqRdtcxRH1S5fIrxImrfWiAcMoOXmZQlvDehTOM9FiCwY?e=kytPVB",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQB_xS6Jeg7bSp8ENJRdg99WATjH_vMdniA9re3HW81fRzk?e=UwYdMQ",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQCbq1FtvyI8QaQ19I8Q359WAYT4M-bQMAO4fncxjdeg4_4?e=cIQCSw",
+          "https://1drv.ms/v/c/f651fc0438fe2ae3/IQC2EFCjqUyFTZkJz-L8_5HPAVQFXxkU4kF00jBYi4AB6Ng?e=Ye68aC"
+        ]
+      },
+      "seasons_names": {
+        "season1": "Sunshine Girls Season 1"
+      }
+    }
+  },
+  "5192": {
+    "lang": "A",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BNzkyM2Q3ZGEtMzE2YS00ZDJiLWFiMjgtN2QzMzEzZmRkOGRmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "name": "A",
+    "seasons": {
+      "Sunshine Girls Season 1": {
+        "episodes_url": [
+          null,
+          "a"
+        ]
+      },
+      "seasons_names": {
+        "season1": "A Season 1"
+      }
+    }
+  },
+  "5193": {
+    "lang": "h",
+    "mainPoster": "https://m.media-amazon.com/images/M/MV5BM2YwM2Q1ZDItMDE0NC00OWU1LWI3NmEtNjZjNjdiYzdlYWQwXkEyXkFqcGc@._V1_.jpg",
+    "name": "Rangbaaz Khauf Ka Khel",
+    "seasons": {
+      "Rangbaaz Khauf Ka Khel Season 1": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQDvfyHiikviRoOnkB3X2xC_ARIv9IvdjopbX8ds-l58-ag?e=Eq5loD",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQB1k0T-y7U_T7VpckwaWErgAcL_YPG98n19xAlBDe5LIPA?e=2dhlmD",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQD2Uc_JqubVSKsHrozQlA5wAcnagauXRPyan5H3wj380aQ?e=kmtPju",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQBK-psq0usZSZDaeflt3GiQAZ23S8x_cls2kozzxGN1O1E?e=XJAXEp",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQBbD8Bn3g3BSrP186eyJDtZAcobOmFaY-bnRs5OOxxNFno?e=FOPB0L",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQATCV6Q8sc8RbmhMp6fJYrYAd2yGSUT-cxNVSK8fe99LyM?e=6dXpEV",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQB1I-lV8RIGQZSZDoy3LRXnAZ2eZYZz_4bMgY0DyQRYOvw?e=8J0Q0x",
+          "https://1drv.ms/v/c/97f08caf0d2bd820/IQDmwbL5KQRVTYX0o6sztGEDAe7wMnZfDKxyjmZDcl3JV6Y?e=t4BEun"
+        ]
+      },
+      "seasons_names": {
+        "season1": "Rangbaaz Khauf Ka Khel Season 1"
+      }
+    }
+  },
   "12122": {
     "lang": "e",
     "mainPoster": "https://m.media-amazon.com/images/M/MV5BZTdkMGNhZmYtNzAxMy00NWJkLThkN2MtNjVkNzY0NzVlMWQ4XkEyXkFqcGdeQXVyMTA0MDgzNTE1._V1_.jpg",
@@ -176458,5 +176545,5 @@
       }
     }
   },
-  "header": 5189
+  "header": 5193
 }
