@@ -174988,8 +174988,17 @@
           "https://1drv.ms/v/c/b393ed2eb431a902/IQDinHVe_SngSa35tX84nZMrAbzUnj0FeZfIJZySBJyczZ4?e=UlJdfH"
         ]
       },
+      "Dark (TV Series 2017–2020) Season 2": {
+        "episodes_url": [
+          null,
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQDSF72wP844SYEYzOiblkVoAd8UE5pOgcNz3H_ffILz24Q?e=AK75mW",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQAgENAT8KqaS7Qd3ZPVCVZwAVZYvvjladbh_WPu3f-rtWA?e=bhdsrf",
+          "https://1drv.ms/v/c/b393ed2eb431a902/IQCF4n0JywfQSobqzRbZ4WvuAZ9BmHS07jtQS6MdKXOCz_U?e=M1un6V"
+        ]
+      },
       "seasons_names": {
-        "season1": "Dark (TV Series 2017–2020) Season 1"
+        "season1": "Dark (TV Series 2017–2020) Season 1",
+        "season2": "Dark (TV Series 2017–2020) Season 2"
       }
     }
   },
