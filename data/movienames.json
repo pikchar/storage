@@ -4241,6 +4241,7 @@
   "5200": "Octopus (TV Series 2026)",
   "5201": "OT 8 Mrityulok",
   "5202": "The Love You Give Me (TV Series 2023)",
+  "5203": "A Love Never Lost",
   "12122": "Designated Survivor",
   "122123": "Arrow",
   "a0001": "The Avengers (2012)",
@@ -17533,7 +17534,7 @@
   "z19368": "A",
   "z19369": "Tom & Cherry (2026) (Pre-DVD)",
   "z1937": "Cocaine Bear (2023)",
-  "z19370": "Haiwaan (2026) (Pre-DVD)",
+  "z19370": "A",
   "z19371": "A",
   "z19372": "A",
   "z19373": "Daayra (2026) (Pre-DVD)",
@@ -18312,6 +18313,10 @@
   "z20082": "G.O.A.T (2026) - GOAT (2026) - G O A T (2026)",
   "z20083": "Hail Mary (2026)",
   "z20084": "Tu Hai Meri Kiran (2026)",
+  "z20085": "Haiwaan (2026)",
+  "z20086": "Haiwaan (2026)",
+  "z20087": "Adhure Hum Adhure Tum (2026)",
+  "z20088": "king (2026) (Pre-DVD)",
   "z2009": "Cash on Delivery (2017)",
   "z2010": "Chaal Jeevi Laiye (2019)",
   "z2011": "Chasani (2019)",
@@ -26300,5 +26305,5 @@
   "z9997": "Meet the Fockers (2004) ",
   "z9998": "Mirrors (2008) ",
   "z9999": "Mojin The Lost Legend (2015) ",
-  "zlast": "20084"
+  "zlast": "20088"
 }
